@@ -17,9 +17,20 @@ Doctoral researcher in management focused on FinTech adoption, DPDP Act and GDPR
 | [Transaction Risk Monitor](https://github.com/Gavz5/transaction-risk-monitor) | Explainable risk rules, anomaly flags and ranked review queues | Financial crime analytics · operational risk |
 | [Financial Planning & Analytics](https://github.com/Gavz5/financial-planning-analytics) | Budget-to-actual variance decomposition and scenario analysis | FP&A · decision support |
 
-**6 runnable case studies · 34 local unit tests passed · Published sample outputs**
+**6 runnable case studies · 46 local unit tests passed · Published sample outputs**
 
-The [interactive portfolio](https://gavz5.github.io/) makes the sample evidence accessible without installing Python. All examples use synthetic data and are independent demonstrations, not live customer, employer, or university systems. Unit-test results are local, not a claim of production certification.
+The [interactive portfolio](https://gavz5.github.io/) makes the sample evidence accessible without installing Python. The original interactive demonstrations use synthetic inputs for controlled testing. Separate reproducible studies use public retail data, official budget and UPI statistics, and a public privacy framework. No confidential employer or university records; these are independent studies, not production deployments. Unit-test results are local, not a claim of production certification.
+
+## Public-data and public-reference studies
+
+- **[Banking data quality](https://github.com/Gavz5/banking-data-quality-pipeline#public-data--public-reference-case-study-23-december-2026)** — UCI retail: 500 rows, 491 accepted, 9 quarantined; synthetic routing metadata. [Results](https://github.com/Gavz5/banking-data-quality-pipeline/blob/main/public_results.json)
+- **[Payment reconciliation](https://github.com/Gavz5/payment-reconciliation-engine#public-data--public-reference-case-study-23-december-2026)** — 41 public retail invoice totals; simulated counterpart and injected faults. [Results](https://github.com/Gavz5/payment-reconciliation-engine/blob/main/public_results.json)
+- **[Transaction risk](https://github.com/Gavz5/transaction-risk-monitor#public-data--public-reference-case-study-23-december-2026)** — 41 retail invoices and 28 illustrative review alerts; no fraud labels. [Results](https://github.com/Gavz5/transaction-risk-monitor/blob/main/public_results.json)
+- **[Financial planning](https://github.com/Gavz5/financial-planning-analytics#public-data--public-reference-case-study-23-december-2026)** — Union Budget FY2025–26 budget versus revised estimates, INR crore. [Results](https://github.com/Gavz5/financial-planning-analytics/blob/main/public_results.json)
+- **[Model risk](https://github.com/Gavz5/model-risk-validation-lab#public-data--public-reference-case-study-23-december-2026)** — 14 official NPCI UPI quarterly observations; walk-forward forecast validation. [Results](https://github.com/Gavz5/model-risk-validation-lab/blob/main/public_results.json)
+- **[Privacy governance](https://github.com/Gavz5/privacy-control-auditor#public-data--public-reference-case-study-23-december-2026)** — NIST Privacy Framework 1.1; eight local control mappings, no implementation audit. [Results](https://github.com/Gavz5/privacy-control-auditor/blob/main/public_results.json)
+
+Each repository includes source attribution, reproducible code, results, explicit limitations and tests. Synthetic controlled experiments remain labelled separately. Public retail input comes from a 500-line UCI sample mirror; invoices and group IDs have been replaced by aliases. No actual bank statement or verified fraud classification is used.
 
 ## Engineering deep dives
 
