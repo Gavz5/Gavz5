@@ -1,30 +1,36 @@
-# Gaurav | Finance, Technology & Research
+# Gaurav | Finance Technology, Risk & Data Governance
 
-I connect banking operations, finance automation, financial risk, privacy engineering and applied analytics through practical, evidence-driven projects.
+I connect banking operations, finance transformation, financial risk, data privacy, and applied analytics through reproducible, evidence-driven engineering case studies.
 
-**Research focus:** FinTech adoption, data protection, regulatory governance and responsible AI. Doctoral researcher in management; MBA in Finance and International Business and BA in Economics. Former banking and financial services experience.
+**[Explore my interactive portfolio →](https://gavz5.github.io/)** · [LinkedIn](https://www.linkedin.com/in/gaurav-y-181927296/) · [ORCID](https://orcid.org/0009-0008-1059-2448)
 
-## Selected portfolio
+Doctoral researcher in management focused on FinTech adoption, DPDP Act and GDPR, regulatory governance and responsible AI. MBA in Finance and International Business; BA in Economics. Former banking and financial services experience.
 
-| Project | What it demonstrates |
-|---|---|
-| [Payment Reconciliation Engine](https://github.com/Gavz5/payment-reconciliation-engine) | Banking operations, deterministic transaction matching, exception handling and audit-ready outputs |
-| [Privacy Control Auditor](https://github.com/Gavz5/privacy-control-auditor) | Evidence-driven control assessments, data governance and remediation prioritization |
-| [Transaction Risk Monitor](https://github.com/Gavz5/transaction-risk-monitor) | Explainable risk rules, transaction monitoring, anomaly triage and review queues |
-| [Financial Planning & Analytics](https://github.com/Gavz5/financial-planning-analytics) | Profit variance bridges, operational scenarios and FP&A reporting |
+## Featured engineering case studies
 
-These are independent portfolio demonstrations with synthetic data, documented assumptions and runnable tests. They are not representations of live customer, employer or university systems.
+| Repository | Engineering evidence | Professional focus |
+|:--|:--|:--|
+| [Banking Data Quality Pipeline](https://github.com/Gavz5/banking-data-quality-pipeline) | SQLite staging and validation, idempotent batch processing, quarantine and rule metrics | Banking data quality · SQL · data governance |
+| [Model Risk Validation Lab](https://github.com/Gavz5/model-risk-validation-lab) | ROC-AUC, Brier score, calibration, PSI and threshold sensitivity on 4,000 synthetic observations | Model risk · analytics · responsible AI |
+| [Payment Reconciliation Engine](https://github.com/Gavz5/payment-reconciliation-engine) | Deterministic matching, duplicate controls, exception queues and audit reporting | Banking operations · finance transformation |
+| [Privacy Control Auditor](https://github.com/Gavz5/privacy-control-auditor) | Evidence matrices, control coverage, weighted remediation priorities | RegTech · privacy engineering · GRC |
+| [Transaction Risk Monitor](https://github.com/Gavz5/transaction-risk-monitor) | Explainable risk rules, anomaly flags and ranked review queues | Financial crime analytics · operational risk |
+| [Financial Planning & Analytics](https://github.com/Gavz5/financial-planning-analytics) | Budget-to-actual variance decomposition and scenario analysis | FP&A · decision support |
 
-## Skills and interests
+**6 runnable case studies · 23 local unit tests passed · Published sample outputs**
 
-- Financial controls, payments, reconciliations, operational risk, process automation
-- Python, SQL, data analytics, financial modelling, Power BI
-- Privacy engineering, RegTech, DPDP Act/GDPR research, governance and audit readiness
-- Responsible AI, evidence-driven policy, research methodology
+The [interactive portfolio](https://gavz5.github.io/) makes the sample evidence accessible without installing Python. All examples use synthetic data and are independent demonstrations, not live customer, employer, or university systems. Unit-test results are local, not a claim of production certification.
 
-## Research and professional network
+## Research and professional focus
 
-- [ORCID research record](https://orcid.org/0009-0008-1059-2448)
-- [LinkedIn](https://www.linkedin.com/in/gaurav-y-181927296/)
+- Banking controls: payments, reconciliations, process automation and financial reporting
+- Data governance: quality checks, audit lineage, privacy engineering and risk prioritisation
+- Quantitative analytics: Python, SQL, financial modelling, risk metrics and research methodology
+- FinTech research: DPDP Act, GDPR, regulatory readiness, consumer trust and responsible AI
 
-I'm interested in research collaboration and opportunities in banking transformation, FinTech, FP&A, governance, privacy operations and analytics.
+## Collaboration
+
+Interested in open-source collaboration and opportunities across banking transformation, finance technology, governance, risk analytics and research. Constructive technical feedback and reproducible issue reports are welcome.
+
+[Portfolio development roadmap](https://github.com/Gavz5/Gavz5/blob/main/ROADMAP.md) · [Professional network](https://www.linkedin.com/in/gaurav-y-181927296/) · [Research record](https://orcid.org/0009-0008-1059-2448)
+
